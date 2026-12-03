@@ -2,8 +2,11 @@
 # Only the changes from quartz.config.default.yaml; see docs/configuration.md.
 extends: default
 configuration:
-  pageTitle: 🪴 Math 1554
+  pageTitle: Math 1554
   baseUrl: math1554.amuhak.com
+  fonts:
+    # Cloudflare's Fonts optimization rewrites Google Fonts links and drops the body and code fonts.
+    fontOrigin: selfHosted
 plugins:
   - source: "@quartz-community/created-modified-date"
     options:
