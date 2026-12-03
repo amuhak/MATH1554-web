@@ -2,7 +2,7 @@
 # Only the changes from quartz.config.default.yaml; see docs/configuration.md.
 extends: default
 configuration:
-  pageTitle: 🪴 Quartz 4.0
+  pageTitle: 🪴 Math 1554
   baseUrl: math1554.amuhak.com
 plugins:
   - source: "@quartz-community/created-modified-date"
