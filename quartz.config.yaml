@@ -21,3 +21,7 @@ plugins:
       customMacros:
         # Defined mid-page in Symmetric Matrices/SVD.md but used before that point.
         "\\b": ["\\begin{bmatrix}#1\\end{bmatrix}", 1]
+  - source: "@quartz-community/footer"
+    options:
+      links:
+        Discord Community: null
