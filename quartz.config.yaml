@@ -24,4 +24,7 @@ plugins:
   - source: "@quartz-community/footer"
     options:
       links:
+        GitHub: null
         Discord Community: null
+      # Replaces the built-in "Created with Quartz vX © year" line, hidden in quartz/styles/custom.scss.
+      message: Created with <a href="https://quartz.jzhao.xyz/">Quartz</a>
