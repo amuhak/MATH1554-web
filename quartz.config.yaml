@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=./quartz/plugins/quartz-plugins.schema.json
+# Only the changes from quartz.config.default.yaml; see docs/configuration.md.
+extends: default
+configuration:
+  pageTitle: 🪴 Quartz 4.0
+  baseUrl: math1554.amuhak.com
+plugins:
+  - source: "@quartz-community/created-modified-date"
+    options:
+      defaultDateType: created
+      priority:
+        - frontmatter
+        - filesystem
+  - source: "@quartz-community/latex"
+    options:
+      # Obsidian renders with MathJax; KaTeX rejects some of its syntax (e.g. `_\vec{v}`).
+      renderEngine: mathjax
+      customMacros:
+        # Defined mid-page in Symmetric Matrices/SVD.md but used before that point.
+        "\\b": ["\\begin{bmatrix}#1\\end{bmatrix}", 1]
